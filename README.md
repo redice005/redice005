@@ -1,100 +1,77 @@
-HARSHLEY ODHIAMBO
+Hi, I'm Harshley Odhiambo
 
-Software Developer | Data Analyst
+Software Developer | Web Developer | Data Analyst
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=Building%20Solutions%20Through%20Code%20%26%20Data&fontSize=25&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
-</p><p align="center">
-  <a href="https://github.com/redice005">
-    <img src="https://img.shields.io/badge/GitHub-redice005-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:harshleyodhiambo055@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>---
+I'm a developer with an academic background in Statistics and Programming, passionate about building practical software solutions and using technology to solve real-world problems.
+
+I enjoy working with web technologies, databases, programming and data analysis. I'm continuously learning and expanding my technical skills through hands-on projects.
+
+---
 
 About Me
 
-I'm a Software Developer and Data Analyst with a background in Statistics and Programming at Kenyatta University.
+- Background in Statistics and Programming.
+- Interested in software and web application development.
+- Passionate about data analysis and visualization.
+- Interested in database management and API integration.
+- Continuously exploring new technologies and improving my development skills.
+- Currently exploring mobile application development.
 
-I enjoy developing modern web and mobile applications, working with databases, automating processes, and transforming data into meaningful insights.
+---
 
-My goal is to combine programming and statistical knowledge to build practical solutions to real-world problems.
+Tech Stack & Tools
 
-- Software and web application development
-- Mobile application development
+Programming Languages
+
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+"PHP" (https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+"R" (https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+Web Development
+
+"React" (https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+"Node.js" (https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+"Django" (https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+Databases
+
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+Tools
+
+"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+Areas of Interest
+
+- Full-Stack Web Development
+- Software Engineering
+- Data Analytics
+- Database Systems
+- API Development and Integration
+- Mobile Application Development (Currently Learning)
+
+---
+
+Projects
+
+I enjoy developing practical applications and experimenting with different technologies.
+
+Some of my project areas include:
+
+- E-commerce applications
+- Hospital appointment management systems
 - Data analysis and visualization
-- Database management
-- API integration
+- API-integrated web applications
 
----
-
-Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,php,kotlin,django,html,css,mysql,postgres,git,github&perline=7" />
-</p>Data Analysis: Python, R, Pandas, Matplotlib, SQL
-
-Mobile Development: Kotlin, Android, Jetpack Compose
-
-Web Development: React, Node.js, Django, HTML, CSS
-
-Databases: MySQL, PostgreSQL
-
-Version Control: Git and GitHub
-
----
-
-Featured Projects
-
-E-commerce Platform
-
-- Full-stack online store developed using Django.
-- Integrated Baraka Payment for online transactions.
-- Python and MySQL.
-
-Kisumu Hospital Appointment System
-
-- Web-based appointment management system.
-- User authentication and appointment scheduling.
-- Django and MySQL.
-
-Data Analysis Projects
-
-- Dataset analysis using Python and SQL.
-- Data visualization and dashboards.
-- Pandas and Matplotlib.
-
-ChatApp – Android
-
-- Android chat application.
-- Local message storage.
-- Kotlin and Jetpack Compose.
-
-Third-Party Trading Platform
-
-- Developed using TypeScript.
-- Integrated Deriv APIs.
-
----
-
-Professional Experience
-
-Software Developer – Third-Party Trading Platform
-
-June – July 2026
-
-- Developed a trading platform using TypeScript.
-- Integrated Deriv APIs.
-
-IT Intern – Kisumu Hospital
-
-2024 – 2025
-
-- Maintained and optimized the hospital management system.
-- Assisted with software updates and bug fixes.
-- Worked with database management using MySQL.
-- Analyzed system data to identify workflow improvements.
+Explore my repositories to see my work and ongoing projects.
 
 ---
 
@@ -111,19 +88,15 @@ GitHub Statistics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=redice005&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=redice005&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=redice005&theme=tokyonight&hide_border=true" />
 </p>---
 
 Connect With Me
 
+- GitHub: "@redice005" (https://github.com/redice005)
+- Email: harshleyodhiambo055@gmail.com
+
+---
+
 <p align="center">
-  <a href="https://github.com/redice005">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:harshleyodhiambo055@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p><p align="center">
-  <i>Building solutions through code and data.</i>
+  <i>Learning, building, and growing through technology.</i>
 </p>
