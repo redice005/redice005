@@ -10,7 +10,6 @@ Building. Learning. Improving.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=120&section=header&text=Welcome%20to%20my%20GitHub&fontSize=28&fontColor=ffffff" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-redice005-181717?style=for-the-badge&logo=github)](https://github.com/redice005)
-[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshleyodhiambo055@gmail.com)
 
 </div>
@@ -27,7 +26,7 @@ I'm passionate about technology, continuous learning, and developing practical s
 
 - Interested in Software Engineering and Web Development.
 - Passionate about Data Analysis and Visualization.
-- Experienced with deploying web applications using Vercel.
+- Experienced in building and deploying web applications.
 - Interested in API integration and database systems.
 - Currently exploring Mobile Application Development.
 
@@ -53,10 +52,10 @@ I'm passionate about technology, continuous learning, and developing practical s
 <img src="https://skillicons.dev/icons?i=mysql,postgres" />
 </p>
 
-### Tools & Platforms
+### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ### Data Analysis
@@ -70,26 +69,6 @@ I'm passionate about technology, continuous learning, and developing practical s
 
 ---
 
-## Deployment & Hosting
-
-I use **Vercel** to deploy and host my web applications.
-
-I enjoy taking projects from development to production, testing deployments, and improving applications through continuous updates.
-
-### Vercel Activity
-
-| Metric | Activity |
-|---|---:|
-| Projects Created | 9 |
-| Longest Deployment Streak | 10 Days |
-| Days Deployed | 62 |
-| Requests Served | 28,240 |
-| Data Served | 420.5 MB |
-
-*Statistics based on my Vercel account activity at the time of recording.*
-
----
-
 ## Areas of Interest
 
 - Full-Stack Web Development
@@ -97,7 +76,6 @@ I enjoy taking projects from development to production, testing deployments, and
 - Data Analytics
 - Database Management
 - API Development and Integration
-- Cloud Deployment
 - Mobile Application Development (Currently Exploring)
 
 ---
@@ -144,6 +122,8 @@ Kenyatta University, Kenya.
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redice005&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br/>
+
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=redice005&theme=tokyonight&hide_border=true" />
 
 </div>
@@ -173,4 +153,3 @@ Kenyatta University, Kenya.
 *Turning ideas into practical solutions through technology.*
 
 </div>
- 
