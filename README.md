@@ -5,12 +5,7 @@
 
 ### Software Developer | Web Developer | Data Analyst
 
-Building. Learning. Improving.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=120&section=header&text=Welcome%20to%20my%20GitHub&fontSize=28&fontColor=ffffff" width="100%" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-redice005-181717?style=for-the-badge&logo=github)](https://github.com/redice005)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshleyodhiambo055@gmail.com)
+Turning ideas into practical solutions through technology.
 
 </div>
 
@@ -18,91 +13,60 @@ Building. Learning. Improving.
 
 ## About Me
 
-I'm a Software Developer and Data Analyst with an academic background in Statistics and Programming at Kenyatta University.
+I'm a developer with an academic background in Statistics and Programming at Kenyatta University.
 
-I enjoy building web applications, working with databases, integrating APIs, and transforming data into meaningful insights.
+I enjoy building practical software solutions, working with data, and exploring technologies that solve real-world problems.
 
-I'm passionate about technology, continuous learning, and developing practical solutions to real-world problems.
-
-- Interested in Software Engineering and Web Development.
-- Passionate about Data Analysis and Visualization.
-- Experienced in building and deploying web applications.
-- Interested in API integration and database systems.
-- Currently exploring Mobile Application Development.
+- Interested in web development and software engineering.
+- Experienced with Python, JavaScript, TypeScript and SQL.
+- Interested in APIs, databases and data analysis.
+- Currently exploring new technologies and improving my development skills.
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack
 
-### Programming Languages
+**Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,r" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
-### Web Development
+**Frameworks and Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,django,html,css" />
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Databases
+**Databases**
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Tools
+**Data Analysis**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### Data Analysis
-
-- Python
-- Pandas
-- Matplotlib
-- SQL
-- Statistical Analysis
-- Data Visualization
-
----
-
-## Areas of Interest
-
-- Full-Stack Web Development
-- Software Engineering
-- Data Analytics
-- Database Management
-- API Development and Integration
-- Mobile Application Development (Currently Exploring)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
 ## Projects
 
-Some of the applications and solutions I've worked on include:
+### E-Commerce Platform
+A web-based e-commerce application built with Django, featuring product management and Baraka Payment integration.
 
-**E-commerce Platform**
-- Django-based online store.
-- Baraka Payment integration.
-- Python and MySQL.
+### Hospital Appointment Management System
+A Django and MySQL application designed to support hospital appointment scheduling and management.
 
-**Kisumu Hospital Appointment System**
-- Web-based appointment management.
-- User authentication and appointment scheduling.
-- Django and MySQL.
+### Data Analysis Projects
+Projects involving data processing, statistical analysis and visualization using Python, Pandas, Matplotlib and SQL.
 
-**Data Analysis Projects**
-- Dataset analysis using Python and SQL.
-- Data visualization using Pandas and Matplotlib.
-
-**Third-Party Trading Platform**
-- TypeScript-based trading platform.
-- Deriv API integration.
-
-Explore my repositories to see my projects and development work.
+### Third-Party Trading Platform
+A web application built with TypeScript and Deriv APIs.
 
 ---
 
@@ -118,13 +82,22 @@ Kenyatta University, Kenya.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=redice005&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redice005&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=redice005&theme=tokyonight&hide_border=true" />
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>277</h2>
+<b>Total Contributions</b>
+</td>
+<td align="center" width="33%">
+<h2>2</h2>
+<b>Current Streak</b>
+</td>
+<td align="center" width="33%">
+<h2>10</h2>
+<b>Longest Streak</b>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -137,16 +110,11 @@ Kenyatta University, Kenya.
 <a href="https://github.com/redice005">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="mailto:harshleyodhiambo055@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br><br>
 
 ### Building. Learning. Improving.
 
