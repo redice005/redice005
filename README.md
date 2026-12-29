@@ -18,7 +18,7 @@ I'm a developer with an academic background in Statistics and Programming at Ken
 I enjoy building practical software solutions, working with data, and exploring technologies that solve real-world problems.
 
 - Interested in web development and software engineering.
-- Experienced with Python, JavaScript, TypeScript and SQL.
+- Experienced with Python, Java, JavaScript, TypeScript and SQL.
 - Interested in APIs, databases and data analysis.
 - Currently exploring new technologies and improving my development skills.
 
@@ -29,9 +29,9 @@ I enjoy building practical software solutions, working with data, and exploring 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
 **Frameworks and Tools**
@@ -57,7 +57,7 @@ I enjoy building practical software solutions, working with data, and exploring 
 ## Projects
 
 ### E-Commerce Platform
-A web-based e-commerce application built with Django, featuring product management and Baraka Payment integration.
+A web-based e-commerce application built with Java and MySQL.
 
 ### Hospital Appointment Management System
 A Django and MySQL application designed to support hospital appointment scheduling and management.
